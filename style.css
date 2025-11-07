@@ -1,8 +1,7 @@
 /* Estilo general */
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #fef9e7, #f9e79f);
-  margin: 0;
+   background: linear-gradient(135deg, #d6eaf8, #aed6f1);
   padding: 0;
   color: #333;
 }
